@@ -1,0 +1,13 @@
+﻿{
+  "image_size": [224, 224],
+  "normalization": "zero_one",
+  "supported_extensions": [".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"],
+  "known_unsupported_image_extensions": [".gif", ".heic", ".heif", ".avif", ".ico", ".svg", ".jp2"],
+  "minimum_width": 32,
+  "minimum_height": 32,
+  "train_fraction": 0.70,
+  "validation_fraction": 0.15,
+  "test_fraction": 0.15,
+  "random_seed": 42,
+  "source_group_regex": null
+}
